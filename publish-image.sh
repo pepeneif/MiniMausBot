@@ -9,7 +9,7 @@ set -eu
 SRC=${1:-}
 TAG=${2:-}
 [ -n "$SRC" ] && [ -n "$TAG" ] || { echo "uso: $0 <imagen-local> <tag>"; exit 2; }
-DST=ghcr.io/pepeneif/minimausbot:$TAG
+DST=ghcr.io/pepeneif/omb-propio-merkle:$TAG
 
 docker image inspect "$SRC" >/dev/null 2>&1 || { echo "no existe $SRC"; exit 1; }
 docker tag "$SRC" "$DST"

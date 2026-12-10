@@ -66,26 +66,19 @@ Lo que **todavía no** hace y está en el plan:
 
 La versión instalada está fijada en [`VERSION`](VERSION). Cambiar ese archivo es cambiar de versión para todas las instalaciones nuevas.
 
-### Imagen propia de Merkle
+### Imagen
 
-Hoy MiniMausBot instala la imagen pública de OpenMausBot. Para instalar en su lugar
-el build de `OMB-Propio-Merkle` (`v0.1.200-cos-r3`, con nuestros parches de UI) hace falta
-publicarlo una vez en GHCR con un token que tenga el permiso `write:packages`:
+MiniMausBot instala `ghcr.io/pepeneif/omb-propio-merkle:v0.1.200-merk`, que es el build de
+`OMB-Propio-Merkle` (`v0.1.200-cos-r3`) con nuestros parches de UI. El paquete es público.
+
+Para publicar una imagen nueva:
 
 ```sh
 docker login ghcr.io -u pepeneif        # token con write:packages
-./publish-image.sh openmausbot:v0.1.200-cos-r3 v0.1.200-merk
+./publish-image.sh openmausbot:v0.1.200-cos-r3 v0.1.201-merk
 ```
 
-Después, cada instalación lo usa con una variable:
-
-```sh
-MINIMAUSBOT_IMAGE=ghcr.io/pepeneif/minimausbot:v0.1.200-merk \
-  sudo -E sh install.sh --domain maus.example.com
-```
-
-El token actual de GitHub no tiene `write:packages`, así que el push se rechaza con
-`permission_denied`. Es el único paso pendiente para que la imagen por defecto sea la nuestra.
+y actualizar `VERSION`.
 
 ## Licencia y atribución
 

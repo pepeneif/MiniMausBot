@@ -1,7 +1,6 @@
 # MiniMausBot — versión fijada
 #
 # MINIMAUSBOT_IMAGE es la imagen que se instala. Cambiarla es cambiar de versión.
-# Para usar el build propio de Merkle (OMB-Propio-Merkle v0.1.200-cos-r3):
-#   MINIMAUSBOT_IMAGE=ghcr.io/pepeneif/minimausbot:v0.1.200-merk
-MINIMAUSBOT_IMAGE=ghcr.io/milind-soni/openmausbot:v0.1.201
+# Imagen: OMB-Propio-Merkle v0.1.200-cos-r3, publicada el 2026-12-10.
+MINIMAUSBOT_IMAGE=ghcr.io/pepeneif/omb-propio-merkle:v0.1.200-merk
 MINIMAUSBOT_CHANNEL=stable
