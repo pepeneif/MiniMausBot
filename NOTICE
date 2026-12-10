@@ -1,0 +1,10 @@
+MiniMausBot
+
+Este proyecto empaqueta OpenMausBot (https://github.com/milind-soni/OpenMausBot),
+licenciado bajo Apache License 2.0. El instalador descarga y ejecuta el instalador
+oficial de ese proyecto; MiniMausBot no reclama autoría sobre él.
+
+OpenMausBot — Copyright its contributors.
+Licencia completa: https://github.com/milind-soni/OpenMausBot/blob/main/LICENSE
+
+MiniMausBot no está afiliado a OMB-Propio-Merkle ni modifica sus archivos.
